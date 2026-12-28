@@ -19,8 +19,8 @@ I am also open to relevant paid internships. I can work on-site, hybrid or remot
 | Project | What it shows | Status |
 |---|---|---|
 | [AI Parking Complaint Assistant](https://github.com/SohailBabar24/ai-parking-complaint-assistant) | Reads a complaint, finds the approved answer and saves a Gmail draft. Make.com, OpenAI, Supabase | Prototype, switched off |
-| [DIY Measures](https://sohail.digiparat.com/en/diy-measures/) | A website with [21 free calculators](https://diymeasures.com) for home projects. TypeScript | Live |
-| [DIY Measures SEO Agent](https://sohail.digiparat.com/en/diy-measures-seo-agent/) | Daily website checks and reports, within fixed limits. JavaScript, Python, Claude | Partially operational |
+| [DIY Measures](https://github.com/SohailBabar24/diy-measures-calculators) | The formulas and 400 tests behind [21 free calculators](https://diymeasures.com). TypeScript | Live |
+| [DIY Measures SEO Agent](https://github.com/SohailBabar24/diy-measures-seo-agent) | Daily website checks and reports, within fixed limits. JavaScript, Python, Claude | Partially operational |
 | [DigiParat CRM](https://github.com/SohailBabar24/digiparat-crm-overview) | Leads, follow-ups and email workflows. PHP, MySQL. Overview only, the code is private | In development |
 | [AI Content Workflow](https://github.com/SohailBabar24/ai-content-workflow) | One form becomes a document and an email. Make.com, OpenAI, Google Docs. Documentation only | Prototype, switched off |
 | [DigiParat website](https://sohail.digiparat.com/en/digiparat-website/) | The website of my own company, in Danish and English. WordPress | Live |
