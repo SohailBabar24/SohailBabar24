@@ -12,7 +12,7 @@ I build AI workflows in Make.com with OpenAI, connect them to tools such as Gmai
 
 I am also open to relevant paid internships. I can work on-site, hybrid or remote in Denmark, or remotely for employers abroad.
 
-[Portfolio and CV](https://sohail.digiparat.com/en/) | [LinkedIn](https://www.linkedin.com/in/babar-sohail-471a05412) | [Email](mailto:hello@digiparat.com)
+[Portfolio and CV](https://sohail.digiparat.com/en/) | [LinkedIn](https://www.linkedin.com/in/babar-sohail-dk/) | [Email](mailto:hello@digiparat.com)
 
 ## Projects
 
